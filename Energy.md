@@ -14,6 +14,7 @@ All tile entities which hold energy typically want a way to display their energy
 * Redstone Flux
 * Tesla
 * Joules
+
 Each unit has a colour and will be shown in the energy bar represented by the chosen colour. Clicking will just cycle the unit.
 Now a few methods you will need to use to get your energy bar working.
 In your gui class, you will need the `initGui` method where you just add the button to the list of buttons which (quite respectively) is called `buttonList`. Now to make the cycle work, you need to add the `actionPerformed` method which will allow you to check if your energy bar has been clicked and then call the `energyBar.actionPerformed` method. Everything else is handled respectively.
