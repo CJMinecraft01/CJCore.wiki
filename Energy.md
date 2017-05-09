@@ -1,4 +1,3 @@
-# Energy
 Energy is a crucial part of the API. The API does not provide a way to hold energy (apart from coFH Redstone Flux) but does allow easy integration between **most** tech mods. 
 
 ## Storing Energy
