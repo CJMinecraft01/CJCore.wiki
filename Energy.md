@@ -22,5 +22,5 @@ Now a few methods you will need to use to get your energy bar working:
 In your gui class, you will need the ```initGui``` method where you just add the button to the list of buttons which (quite respectively) is called ```buttonList```. Now to make the cycle work, you need to add the ```actionPerformed``` method which will allow you to check if your energy bar has been clicked and then call the ```energyBar.actionPerformed``` method. Everything else is handled respectively.
 Now that all of the actual rendering functionality is working, we need to now set the energy and capacity for the [EnergyBar](https://github.com/CJMinecraft01/CJCore/blob/master/src/main/java/cjminecraft/core/client/gui/EnergyBar.java). To do this just do ```energyBar.updateEnergyBar``` which takes in the energy and capacity respectively. Unfortunately, majority of the time, your energy will be server side, however this can be synced to the client which will be covered later on.
 
-##Syncing server side data to the client
+## Syncing server side data to the client
 TODO
