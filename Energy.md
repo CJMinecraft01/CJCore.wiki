@@ -16,7 +16,7 @@ All tile entities which hold energy typically want a way to display their energy
 * Redstone Flux
 * Tesla
 * Joules
-* Energy Unit (IC<sup>2</sup>)
+* Energy Unit (IC<sub>2</sub>)
 
 Each unit has a colour and will be shown in the energy bar represented by the chosen colour. Clicking will just cycle the unit.
 Now a few methods you will need to use to get your energy bar working:
